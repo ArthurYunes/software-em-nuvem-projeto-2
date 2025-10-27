@@ -6,9 +6,9 @@ app.get("/", function(req,res){
 })
 
 app.get("/home", function(req,res){
-    res.send("<h1>This would be an example of a homepage</h1>");
+    res.send("<h1>This would be an example of a homepage (it was also modified in 27/10/25 at 7:18 pm)</h1>");
 })
- 
+
 app.get("/search/:name", function(req,res){
     res.send("name search: " + req.params.name);
 })
@@ -20,7 +20,6 @@ app.get("/register/{:name}", function(req,res){
     }else{
         res.send("name added");
     }
-    
 })
 
 app.listen(process.env.PORT ?? 4000,function(error){
